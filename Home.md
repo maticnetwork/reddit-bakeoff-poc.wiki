@@ -3,7 +3,7 @@
 * [What does the user flow look like?]()
 
 ### FAQs
-* [How to exit from Matic chain?](/Withdraw:-How-to-exit-from-Matic-chain)
+* [How to exit from Matic chain?](./Withdraw:-How-to-exit-from-Matic-chain)
 * [What is Plasma?]()
 * [What are Fast Exits?]()
 
