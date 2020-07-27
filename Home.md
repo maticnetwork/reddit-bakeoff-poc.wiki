@@ -11,7 +11,7 @@
 
 * [Testing results]()
 * [Understanding Matic's architecture]()
-* [Setting up the repository Locally]()
+* [Setting up the repository locally]()
 * [Performing benchmark testing]()
 * [Fast Exit: Understanding Liquidity Provider and Interest Rates]()
 
