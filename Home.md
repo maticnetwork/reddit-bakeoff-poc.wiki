@@ -9,10 +9,10 @@
 
 ### Technical Understanding
 
-* [Testing results]()
-* [Understanding Matic's architecture]()
 * [Setting up the repository locally]()
 * [Performing benchmark testing]()
+* [Testing results]()
+* [Understanding Matic's architecture]()
 * [Fast Exit: Understanding Liquidity Provider and Interest Rates]()
 
 
