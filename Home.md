@@ -5,7 +5,7 @@
 
 ### FAQs
 * [How to exit from Matic chain?](./Withdraw:-How-to-exit-from-Matic-chain)
-* [What is Plasma?]()
+* [What is Sidechain & Plasma?](https://docs.matic.network/docs/home/blockchain-basics/sidechain)
 * [What are Fast Exits?]()
 
 ### Technical Understanding
