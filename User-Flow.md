@@ -15,10 +15,12 @@ Users can also choose the enable a renewable option which ensures that the membe
 
 ## Execution plan details
 
-Initially the contracts has to be deployed on mumbai testnet. The web3 interaction methods have to be created and then the complete flow explained above in the overview section is simulated by writing a script that calls these web3 methods. The next steps is creating API's that will allow the users to interact with these contract from a very simple UI. Parallely, we need to develop a dashboard that shows the analytics of the contracts performance on matic. 
+Initially the contracts has to be deployed on mumbai testnet. The web3 interaction methods have to be created and then the complete flow explained above in the overview section is simulated by writing a script that calls these web3 methods.
 
-The subreddit token contract deployed on matic will be "manually" mapped to the corresponding contract on ethereum. 
+The subreddit token contract deployed on matic will be mapped to the corresponding contract on ethereum. 
 
-When the users need to exit their community points token from matic, they need to burn their tokens on Matic and then submit a proof of the burn transaction on ethereum. Once the tx is confirmed, the ERC20 tokens are minted on the Subreddit token contract on ethereum. The user is given an exit NFT. 
+When the users need to exit their community points token from matic, they need to burn their tokens on Matic and then submit a proof of the burn transaction on ethereum. Once the proof is verified, the user is given an ExitNFT. 
 
-Here the user has two options. Either do a fast exit or wait for the 7 days challenge period. If the user opts for a fast exit, then the user transfer the exit token ownership to an exchange contract that gives ERC20 tokens in return. A small fees in the form of the tokens is deducted during this swap. The exchange contract which is the current owner of the exit token can then get the minted tokens once the challenge period is over.
+From here the user has two options. Either do a fast exit or wait for the 7 days challenge period. If the user opts for a fast exit, then the user transfer the exit token ownership to an exchange contract that gives ERC20 tokens in return. A small fees in the form of the tokens is deducted during this swap. 
+
+The ERC20Mintable contract is a plasma security enabled contract that will ensure that the exited tokens can be withdrawn by the holder of the exit NFT only after a period of 7 days.
