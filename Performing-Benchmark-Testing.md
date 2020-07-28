@@ -1,5 +1,3 @@
-# Benchmark Testing
-
 ### Requirements
 
 - Go version 1.13 or above
