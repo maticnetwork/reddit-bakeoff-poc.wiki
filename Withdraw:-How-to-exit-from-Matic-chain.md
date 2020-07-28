@@ -2,6 +2,7 @@ Withdrawal from Matic chain is a three-step process. The user is required to bur
 
 ## What are Checkpoints?
 
+
 ## What is Challenge Period?
 
 We want to make sure that the output being referenced is actually unspent, so we introduce a challenge period. Basically, a challenge period is a period of time in which people can challenge the validity of the exit by proving that the UTXO is actually spent. Users can prove a UTXO is spent by revealing another transaction that spends the UTXO signed by the user who started the exit.

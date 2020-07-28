@@ -182,4 +182,4 @@ The script is dependent on `test2.js` and queries from the locally stored `/info
 
 **Function Calls**: 
 - [`swap`](https://github.com/maticnetwork/reddit-bakeoff-poc/blob/8a6dd8153f6dcf2d449cbfacb108a8c9993f7775/scripts/test3-fast-exit.js#L80) on FastExit.sol
-- 
+
