@@ -6,7 +6,7 @@
 ### FAQs
 * [How to exit from Matic chain?](./Withdraw:-How-to-exit-from-Matic-chain)
 * [What is Sidechain & Plasma?](https://docs.matic.network/docs/home/blockchain-basics/sidechain)
-* [What are Fast Exits?](./Fast-exits)
+* [What are Fast Exits?](./Fast-Exits)
 * [How and why a cross chain token mapping is required?](https://docs.matic.network/docs/develop/advanced/mapping-assets)
 
 ### Technical Understanding
