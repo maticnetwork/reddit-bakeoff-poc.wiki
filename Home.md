@@ -7,8 +7,8 @@
 
 * [Setting up the repository locally](./Local-Setup)
 * [Performing benchmark testing](./Performing-Benchmark-Testing)
-* [Testing results](./Benchamarking-Results)
-* [Understanding Matic's architecture]()
+* [Testing results](./Benchmarking-Results)
+* [Understanding Matic's architecture](./Matic's-Architecture)
 * [Fast Exit: Understanding Liquidity Provider and Interest Rates](./Fast-Exits)
 
 ### FAQs
