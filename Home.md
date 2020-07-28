@@ -1,6 +1,7 @@
 
 ### Beginner
-* [What does the user flow look like?]()
+* [Overview of Reddit Community Points](./Overview.md)
+* [What does the user flow look like?](./User-Flow.md)
 
 ### Technical Understanding
 
@@ -8,7 +9,7 @@
 * [Performing benchmark testing]()
 * [Testing results]()
 * [Understanding Matic's architecture]()
-* [Fast Exit: Understanding Liquidity Provider and Interest Rates]()
+* [Fast Exit: Understanding Liquidity Provider and Interest Rates](./Fast-Exits.md)
 
 ### FAQs
 
