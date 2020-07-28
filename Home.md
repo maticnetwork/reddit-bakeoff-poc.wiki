@@ -6,8 +6,8 @@
 ### Technical Understanding
 
 * [Setting up the repository locally](./Local-Setup)
-* [Performing benchmark testing]()
-* [Testing results]()
+* [Performing benchmark testing](./Performing-Benchmark-Testing)
+* [Testing results](./Benchamarking-Results)
 * [Understanding Matic's architecture]()
 * [Fast Exit: Understanding Liquidity Provider and Interest Rates](./Fast-Exits)
 
