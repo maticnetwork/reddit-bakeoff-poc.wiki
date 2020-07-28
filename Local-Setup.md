@@ -2,4 +2,4 @@ To setup the repository and test out the scripts, you can either choose to test 
 
 ## Test deployed contracts
 
-All addresses for the deployed contracts can be found in (mumbai.json)[../scripts/helpers/mumbai.json] file
+All addresses for the deployed contracts can be found in [mumbai.json](../scripts/helpers/mumbai.json) file
