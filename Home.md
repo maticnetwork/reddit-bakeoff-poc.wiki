@@ -5,7 +5,7 @@
 
 ### Technical Understanding
 
-* [Setting up the repository locally](/hello)
+* [Setting up the repository locally](../hello)
 * [Performing benchmark testing]()
 * [Testing results]()
 * [Understanding Matic's architecture]()
