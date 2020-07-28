@@ -1,5 +1,6 @@
 ### Requirements
 
+- Switch over to `reddit_benchmark` branch
 - Go version 1.13 or above
 
 
