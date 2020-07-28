@@ -1,5 +1,6 @@
 
 ### Beginner Documentation
+* [Overview of Reddit community points](./Overview-of-reddit-Community-points)
 * [What does the user flow look like?](./User-Flow)
 
 ### FAQs
