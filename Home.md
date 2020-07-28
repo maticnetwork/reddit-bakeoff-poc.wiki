@@ -48,15 +48,21 @@
 * Fast Exits
   * What are Fast Exits?
     
-It is possible to bypass the 7 day Challenge period by swapping the ExitNFT for your asset (paying a small amount of fee) from a liquidity provider on the Main chain. Read more [here](Fast-Exits.md).
+    It is possible to bypass the 7 day Challenge period by swapping the ExitNFT for your asset (paying a small amount of fee) from a liquidity 
+    provider on the Main chain. Read more [here](Fast-Exits.md).
     
   * What happens to the swapped NFT?
 
-The liquidity provider becomes the new owner of the exit NFT swapped by the actual user. After the 7 day challenge period, the liquidity provider can exchange this Exit NFT to get the equivalent tokens represented by the exit NFT
+    The liquidity provider becomes the new owner of the exit NFT swapped by the actual user. After the 7 day challenge period, the liquidity 
+    provider can exchange this Exit NFT to get the equivalent tokens represented by the exit NFT
 
   * What is the incentive for the Liquidity Provider?
 
-The liquidity provider charges an interest in return of letting the user bypass the challenge period. The liquidity provider waits for the 7 day period and then finally receives the actual amount of tokens without any deductions. For example, If the user withdrew 100 tokens from Matic chain, then after submitting the withdraw proof, the user gets an exit NFT token that he swaps using the fast exit mechanism. But the user receives just 99 tokens(considering the interest rate to be 1%). The liquidity provider who is now the new owner of the exit NFT can wait for 7 days and get the 100 tokens to their address. 
+    The liquidity provider charges an interest in return of letting the user bypass the challenge period. The liquidity provider waits for the 
+    7 day period and then finally receives the actual amount of tokens without any deductions. For example, If the user withdrew 100 tokens 
+    from Matic chain, then after submitting the withdraw proof, the user gets an exit NFT token that he swaps using the fast exit mechanism. 
+    But the user receives just 99 tokens(considering the interest rate to be 1%). The liquidity provider who is now the new owner of the exit 
+    NFT can wait for 7 days and get the 100 tokens to their address. 
 
 
 
