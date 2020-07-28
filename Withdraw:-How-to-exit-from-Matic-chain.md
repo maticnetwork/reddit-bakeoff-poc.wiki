@@ -1,6 +1,6 @@
 # Withdrawal process from Matic
 
-Withdrawal from Matic chain is a three-step process. The user is required to burn their asset on Matic, submit the proof of this burn on Main chain, which is verified against the checkpoint (submitted by the validators) including the block data consisting of the transaction. Once the verification is successful, the user receives an ExitNFT, which is an NFT representative of the asset withdrawn from Matic. The user can either choose to wait for the Challenge Exit Period (7 days on Mainnet; ~5 minutes on Testnet) or swap their ExitNFT for their token (paying a certain fee) from a liquidity maintainer contract. 
+Withdrawal from Matic chain is a three-step process. The user is required to burn their asset on Matic, submit the proof of this burn on Main chain, which is verified against the checkpoint (submitted by the validators) including the block data consisting of the transaction. Once the verification is successful, the user receives an ExitNFT, which is an NFT representative of the asset withdrawn from Matic. The user can either choose to wait for the Challenge Exit Period (7 days on Mainnet; ~5 minutes on Testnet) or immediately exit by selling their ExitNFT for their token (paying a certain fee) from a fast-exit liquidity provider contract. 
 
 ## What is Challenge Period?
 
@@ -8,7 +8,7 @@ We want to make sure that the output being referenced is actually unspent, so we
 
 ## What is an ExitNFT?
 
-ExitNFT is an NFT that is minted for the user on confirmation of their withdraw on Ethereum chain. This NFT is representative of the amount and asset they're trying to withdraw. Using this ExitNFT the user can either choose to wait for the Challenge Exit Period and get their claimed assets on main chain or get the exitNFT swapped from a liquidity provider on the main chain. 
+ExitNFT is an NFT that is minted for the user on confirmation of their withdraw on Ethereum chain. This NFT is representative of the amount and asset they're trying to withdraw. Using this ExitNFT the user can either choose to wait for the Challenge Exit Period and get their claimed assets on main chain or sell the exitNFT to a fast-exit liquidity provider on Ethereum. 
 
 ## The two types of Exits
 
