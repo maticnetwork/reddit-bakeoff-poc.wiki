@@ -1,5 +1,7 @@
 Withdrawal from Matic chain is a three-step process. The user is required to burn their asset on Matic, submit the proof of this burn on Main chain, which is verified against the checkpoint (submitted by the validators) including the block data consisting of the transaction. Once the verification is successful, the user receives an ExitNFT, which is an NFT representative of the asset withdrawn from Matic. The user can either choose to wait for the Challenge Exit Period (7 days on Mainnet; ~5 minutes on Testnet) or immediately exit by selling their ExitNFT for their token (paying a certain fee) from a fast-exit liquidity provider contract. 
 
+## What are Checkpoints?
+
 ## What is Challenge Period?
 
 We want to make sure that the output being referenced is actually unspent, so we introduce a challenge period. Basically, a challenge period is a period of time in which people can challenge the validity of the exit by proving that the UTXO is actually spent. Users can prove a UTXO is spent by revealing another transaction that spends the UTXO signed by the user who started the exit.
